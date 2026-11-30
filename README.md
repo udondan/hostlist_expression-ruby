@@ -95,12 +95,9 @@ hosts = hostlist_expression("host-[1~3].com", "~")
 hosts = hostlist_expression("host-[1~3,A-C,x/z].com", ["~", "-", "/"])
 ```
 
-## Development
+## Security and contributing
 
-```sh
-bundle install
-bundle exec rake    # runs RuboCop and the RSpec suite
-```
+See [SECURITY.md](https://github.com/udondan/hostlist_expression-ruby/blob/main/SECURITY.md) for how to report a vulnerability and [CONTRIBUTING.md](https://github.com/udondan/hostlist_expression-ruby/blob/main/CONTRIBUTING.md) for how to set up, test and contribute.
 
 ## License
 
