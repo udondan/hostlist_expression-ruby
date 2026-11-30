@@ -9,7 +9,7 @@ group :development do
   gem "rspec", "3.13.2"
   gem "rubocop", "1.93.0"
   gem "rubocop-rake", "0.7.1"
-  gem "rubocop-rspec", "3.10.2"
+  gem "rubocop-rspec", "3.11.0"
   gem "simplecov", "1.3.2"
   gem "simplecov-cobertura", "4.0.0"
 end
