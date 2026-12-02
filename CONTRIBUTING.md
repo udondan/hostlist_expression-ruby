@@ -41,9 +41,9 @@ The `qlty` CI job fails a pull request that introduces new code smells compared 
 
 ## CI
 
-`.github/workflows/ci.yml`: every job waits for the `Queue` job (boarding-gate) and fails if it failed, so nothing runs in parallel while another run holds the turn. On pull requests, `Lint` and the test matrix only run if the `changes` job (`dorny/paths-filter`) found a changed code or build file. When the code starts depending on another file, add it to that filter, or the checks silently skip. Pushes to main always run the tests. The Ruby version for lint and publishing is pinned only in `mise.toml` (`ruby/setup-ruby` reads it from there); the test matrix lists the supported versions.
+`.github/workflows/test.yml`: every job waits for the `Queue` job (boarding-gate) and fails if it failed, so nothing runs in parallel while another run holds the turn. On pull requests, `Lint` and the test matrix only run if the `changes` job (`dorny/paths-filter`) found a changed code or build file. When the code starts depending on another file, add it to that filter, or the checks silently skip. Pushes to main always run the tests. The Ruby version for lint and publishing is pinned only in `mise.toml` (`ruby/setup-ruby` reads it from there); the test matrix lists the supported versions.
 
-CodeQL (`.github/workflows/codeql.yml`) runs from the CI workflow, one analysis per language, each only when its `codeql-<language>` filter matches. The `required` job covers it: a skipped analysis passes, and an analysis fails on an alert of severity `error` or of security severity high or above.
+CodeQL (`.github/workflows/codeql.yml`) runs from the Test workflow, one analysis per language, each only when its `codeql-<language>` filter matches. The `required` job covers it: a skipped analysis passes, and an analysis fails on an alert of severity `error` or of security severity high or above.
 
 ## Commits
 
