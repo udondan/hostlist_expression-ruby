@@ -60,3 +60,64 @@ mode = "block"
 [[source]]
 name = "default"
 default = true
+
+# Linters that match this repository's contents. actionlint and zizmor already
+# run directly in .github/workflows/test.yml, so they are not repeated here.
+
+[[plugin]]
+name = "yamllint"
+
+[[plugin]]
+name = "markdownlint"
+
+[[plugin]]
+name = "gitleaks"
+
+# Uses the repository's existing .rubocop.yml, the same config CI's rubocop step
+# reads. package_file points at the Gemfile so qlty runs rubocop through the
+# project's bundle, which provides the rubocop-rake and rubocop-rspec plugins the
+# .rubocop.yml loads.
+[[plugin]]
+name = "rubocop"
+package_file = "Gemfile"
+
+# GitHub Actions uses the `on:` key, which yamllint reads as the truthy value
+# "on". This is required syntax, not a style choice.
+[[triage]]
+match.rules = ["yamllint:truthy"]
+set.ignored = true
+
+# The workflows pin actions by full SHA and carry explanatory comments and URLs
+# that run past 80 columns; the Markdown and prose keep deliberately long lines.
+# Line length here is formatting noise, not a defect.
+[[triage]]
+match.rules = ["yamllint:line-length"]
+set.ignored = true
+
+# The two-spaces-before-inline-comment rule is pure style and the repository's
+# workflows consistently use a single space.
+[[triage]]
+match.rules = ["yamllint:comments"]
+set.ignored = true
+
+# The docs wrap prose and link definitions in long lines on purpose, so the
+# Markdown line-length rule only adds noise.
+[[triage]]
+match.rules = ["markdownlint:MD013"]
+set.ignored = true
+
+# The release-please CHANGELOG is machine-generated: it leaves blank lines around
+# the generated sections and repeats headings such as "Bug Fixes" across
+# versions, so the consecutive-blank-line and duplicate-heading rules don't apply.
+[[triage]]
+match.rules = ["markdownlint:MD012"]
+set.ignored = true
+
+[[triage]]
+match.rules = ["markdownlint:MD024"]
+set.ignored = true
+
+# The CHANGELOG is owned by release-please; its formatting is not hand-maintained.
+[[exclude]]
+plugins = ["markdownlint"]
+file_patterns = ["CHANGELOG.md"]
