@@ -4,6 +4,8 @@ Instructions for coding agents. `CLAUDE.md` is a symlink to this file.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before you change anything: its rules for setup, tests and commits apply to agents too.
 
+Run `mise run hooks` before the first commit, and never bypass the hooks with `--no-verify`.
+
 ## Architecture
 
 The public API is one top-level method, `hostlist_expression(expression, separator = [":", "-"])`, in `lib/hostlist_expression.rb`. It delegates to `HostlistExpression.expand`, and the module keeps the helpers private so no further methods land on `Object`. The spec describes the top-level method, which is why `RSpec/DescribeClass` is disabled.
