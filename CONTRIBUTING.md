@@ -12,7 +12,7 @@ mise run hooks
 bundle exec rake    # default task: RuboCop, then RSpec
 ```
 
-`mise run hooks` installs the pre-commit hook from `.githooks` as a symlink into the git hooks directory shared by all worktrees. Don't set `core.hooksPath`. The pre-commit hook runs the fast checks of CI: RuboCop, `qlty check --all` and the qlty smells that are new against `origin/main`. When the commit changes `.github/` or `mise.toml`, it also runs actionlint (with shellcheck) and zizmor (offline) in the versions of `mise.toml`. The tests are not part of a hook; run them as described below.
+`mise run hooks` installs the pre-commit hook from `.githooks` as a symlink into the git hooks directory shared by all worktrees. Run it again in the main checkout after a hook was added. Don't set `core.hooksPath`. The pre-commit hook runs the fast checks of CI: RuboCop, `qlty check --all` and the qlty smells that are new against `origin/main`. When the commit changes `.github/` or `mise.toml`, it also runs actionlint (with shellcheck) and zizmor (offline) in the versions of `mise.toml`. The tests are not part of a hook; run them as described below.
 
 Development gems in `Gemfile` are pinned to exact versions.
 
