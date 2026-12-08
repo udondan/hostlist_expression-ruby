@@ -73,17 +73,17 @@ name = "markdownlint"
 [[plugin]]
 name = "gitleaks"
 
-# shellcheck and shfmt cover the shell scripts: the pre-commit hook in .githooks
-# and the helper scripts in .github/scripts.
+# shellcheck and shfmt cover the shell scripts: the git hooks in .githooks and
+# the helper scripts in .github/scripts.
 [[plugin]]
 name = "shellcheck"
 
 [[plugin]]
 name = "shfmt"
 
-# The pre-commit hook has no extension, so qlty's default shell globs miss it.
+# qlty doesn't detect the git hooks by their shebang, so list them by path.
 [file_types.shell]
-globs = ["*.sh", "*.bash", ".githooks/pre-commit"]
+globs = ["*.sh", "*.bash", ".githooks/*"]
 
 # Uses the repository's existing .rubocop.yml, the same config CI's rubocop step
 # reads. package_file points at the Gemfile so qlty runs rubocop through the
