@@ -17,7 +17,7 @@ Gem::Specification.new do |s|
   s.homepage    = "https://github.com/udondan/hostlist_expression-ruby"
   s.license     = "MIT"
 
-  s.required_ruby_version = ">= 3.3"
+  s.required_ruby_version = ">= 3.4"
 
   s.metadata = {
     "source_code_uri" => "https://github.com/udondan/hostlist_expression-ruby",

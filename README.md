@@ -4,7 +4,7 @@
 
 [![Gem](https://img.shields.io/gem/v/hostlist_expression)](https://rubygems.org/gems/hostlist_expression)
 [![Downloads](https://img.shields.io/gem/dt/hostlist_expression)](https://rubygems.org/gems/hostlist_expression)
-[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.3-CC342D)](hostlist_expression.gemspec)
+[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.4-CC342D)](hostlist_expression.gemspec)
 [![Test](https://github.com/udondan/hostlist_expression-ruby/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/udondan/hostlist_expression-ruby/actions/workflows/test.yml)
 [![codecov](https://codecov.io/gh/udondan/hostlist_expression-ruby/graph/badge.svg)](https://codecov.io/gh/udondan/hostlist_expression-ruby)
 [![Maintainability](https://qlty.sh/gh/udondan/projects/hostlist_expression-ruby/maintainability.svg)](https://qlty.sh/gh/udondan/projects/hostlist_expression-ruby)
@@ -58,7 +58,7 @@ Please note, in an alphabetic range both items are required to be either lowerca
 
 ## Installation
 
-Requires Ruby 3.3 or newer.
+Requires Ruby 3.4 or newer.
 
 ```sh
 gem install hostlist_expression
