@@ -2,7 +2,7 @@
 
 ## Setup
 
-You need Ruby 3.3 or newer. [mise](https://mise.jdx.dev) installs the Ruby version that CI uses for lint and publishing, and actionlint, shellcheck and zizmor in the versions of CI.
+You need Ruby 3.4 or newer. [mise](https://mise.jdx.dev) installs the Ruby version that CI uses for lint and publishing, and actionlint, shellcheck and zizmor in the versions of CI.
 
 For the git hooks you also need [qlty](https://docs.qlty.sh/cli/quickstart) and [jq](https://jqlang.org/download/).
 
@@ -20,7 +20,7 @@ Development gems in `Gemfile` are pinned to exact versions.
 
 ```sh
 bundle exec rubocop                                     # lint only (CI runs this on the Ruby of mise.toml)
-bundle exec rspec                                       # tests only (CI matrix: Ruby 3.3, 3.4, 4.0)
+bundle exec rspec                                       # tests only (CI matrix: Ruby 3.4, 4.0)
 bundle exec rspec spec/hostlist_expression_spec.rb:42   # single example by line
 bundle exec rspec -e "numeric from 1 to 99"             # single example by name
 qlty smells --all                                       # code smells (config in .qlty/qlty.toml)
@@ -38,7 +38,7 @@ The `qlty` CI job fails a pull request that introduces new code smells compared 
 
 ## Project rules
 
-- The minimum Ruby version is 3.3, set in the gemspec and as `TargetRubyVersion` in `.rubocop.yml`.
+- The minimum Ruby version is 3.4, set in the gemspec and as `TargetRubyVersion` in `.rubocop.yml`.
 - The gemspec's `s.files` lists only `lib/hostlist_expression.rb`. Add any new file under `lib/` there too.
 - If you change the dependencies of the gemspec, run `bundle lock` and commit `Gemfile.lock`.
 - Don't bump the version by hand. release-please bumps `s.version` in the gemspec and writes `CHANGELOG.md`.

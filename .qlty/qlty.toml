@@ -57,6 +57,12 @@ test_patterns = [
 [smells]
 mode = "block"
 
+# qlty runs rubocop through the project's bundle with its own Ruby runtime. Pin
+# it to the minimum supported Ruby version, as the default is older and the
+# development dependencies may require a newer one.
+[runtimes.enabled]
+ruby = "3.4.9"
+
 [[source]]
 name = "default"
 default = true
