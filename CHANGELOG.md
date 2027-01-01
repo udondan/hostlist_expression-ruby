@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/udondan/hostlist_expression-ruby/compare/v1.0.4...v2.0.0) (2027-01-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* Ruby 3.4 or newer is required.
+
+### Features
+
+* drop support for Ruby 3.3 ([#125](https://github.com/udondan/hostlist_expression-ruby/issues/125)) ([58f133a](https://github.com/udondan/hostlist_expression-ruby/commit/58f133a1e13247a1c45bb6d02e7c6c6963de56d5))
+
 ## [1.0.4](https://github.com/udondan/hostlist_expression-ruby/compare/v1.0.3...v1.0.4) (2026-11-09)
 
 
