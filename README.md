@@ -4,11 +4,11 @@
 
 [![Gem](https://img.shields.io/gem/v/hostlist_expression)](https://rubygems.org/gems/hostlist_expression)
 [![Downloads](https://img.shields.io/gem/dt/hostlist_expression)](https://rubygems.org/gems/hostlist_expression)
-[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.4-CC342D)](hostlist_expression.gemspec)
+[![Ruby](https://img.shields.io/badge/ruby-%3E%3D%203.4-CC342D)](https://github.com/udondan/hostlist_expression-ruby/blob/main/hostlist_expression.gemspec)
 [![Test](https://github.com/udondan/hostlist_expression-ruby/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/udondan/hostlist_expression-ruby/actions/workflows/test.yml)
 [![codecov](https://codecov.io/gh/udondan/hostlist_expression-ruby/graph/badge.svg)](https://codecov.io/gh/udondan/hostlist_expression-ruby)
 [![Maintainability](https://qlty.sh/gh/udondan/projects/hostlist_expression-ruby/maintainability.svg)](https://qlty.sh/gh/udondan/projects/hostlist_expression-ruby)
-[![License](https://img.shields.io/github/license/udondan/hostlist_expression-ruby)](LICENSE)
+[![License](https://img.shields.io/github/license/udondan/hostlist_expression-ruby)](https://github.com/udondan/hostlist_expression-ruby/blob/main/LICENSE)
 
 Ruby [gem](https://rubygems.org/gems/hostlist_expression) for expanding hostlist expressions.
 
@@ -101,4 +101,4 @@ See [SECURITY.md](https://github.com/udondan/hostlist_expression-ruby/blob/main/
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/udondan/hostlist_expression-ruby/blob/main/LICENSE)
